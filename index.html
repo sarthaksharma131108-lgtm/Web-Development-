@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Campus Event Hub – discover and register for campus events.">
+<title>Campus Event Hub – Home</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="logo" href="index.html">Campus<span>Event</span>Hub</a>
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" aria-label="Main">
+      <a href="index.html" class="current">Home</a>
+      <a href="events.html">Events</a>
+      <a href="registration.html">Register</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero"><div class="container">
+  <h1>Never miss a campus event again.</h1>
+  <p>Workshops, tech talks, cultural nights and sports – all in one place. Browse, search and register in seconds.</p>
+  <a class="btn btn-light" href="events.html">Browse Events</a> <a class="btn btn-ghost" href="registration.html">Register Now</a>
+</div></section>
+<section class="container stats" aria-label="Statistics">
+  <div><strong id="statEvents">0</strong><span>Upcoming events</span></div>
+  <div><strong>4</strong><span>Categories</span></div>
+  <div><strong id="statRegs">0</strong><span>Your registrations</span></div>
+</section>
+<section class="container"><h2>Featured Events</h2><div id="featuredGrid" class="event-grid"></div>
+  <p class="center"><a class="btn" href="events.html">See all events →</a></p></section>
+<section class="container how"><h2>How it works</h2><ol class="steps">
+  <li><strong>Discover</strong><span>Search or filter events by category.</span></li>
+  <li><strong>Check details</strong><span>See date, venue, organizer and seats left.</span></li>
+  <li><strong>Register</strong><span>Fill a short form with instant validation.</span></li></ol></section>
+</main>
+<footer class="site-footer">
+  <div class="container"><p>© 2026 Campus Event Hub · Web Development Mini-Project, Bennett University</p>
+  <p>Built by Sarthak Sharma, Rohit Singh, Divyansh Krishn &amp; Pushpvardhan Raunak</p></div>
+</footer>
+<script src="js/events.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

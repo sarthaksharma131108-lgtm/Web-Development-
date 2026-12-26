@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Campus Event Hub – discover and register for campus events.">
+<title>Register – Campus Event Hub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="logo" href="index.html">Campus<span>Event</span>Hub</a>
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="registration.html" class="current">Register</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="container two-col">
+  <div class="panel"><h1>Event Registration</h1>
+  <p class="meta">All fields are required. Data is stored only in your browser (demo).</p>
+  <div id="successBox" class="success" role="alert" hidden><strong>✔ Success!</strong> <span id="successMsg"></span></div>
+  <form id="registrationForm" novalidate>
+    <label for="name">Full name</label><input id="name" type="text" autocomplete="name"><p class="error-text" id="nameErr"></p>
+    <label for="enroll">Enrollment number</label><input id="enroll" type="text"><p class="error-text" id="enrollErr"></p>
+    <label for="email">Email</label><input id="email" type="email" autocomplete="email"><p class="error-text" id="emailErr"></p>
+    <label for="phone">Mobile number</label><input id="phone" type="tel" inputmode="numeric" maxlength="10"><p class="error-text" id="phoneErr"></p>
+    <label for="eventSelect">Event</label><select id="eventSelect"></select><p class="error-text" id="eventSelectErr"></p>
+    <label class="check"><input id="terms" type="checkbox"> I agree to follow the event rules and campus code of conduct.</label><p class="error-text" id="termsErr"></p>
+    <button class="btn" type="submit">Register</button>
+  </form></div>
+  <aside class="panel"><h2>My registrations</h2><ul id="myRegs" class="reglist"></ul></aside>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container"><p>© 2026 Campus Event Hub · Web Development Mini-Project, Bennett University</p>
+  <p>Built by Sarthak Sharma, Rohit Singh, Divyansh Krishn &amp; Pushpvardhan Raunak</p></div>
+</footer>
+<script src="js/events.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

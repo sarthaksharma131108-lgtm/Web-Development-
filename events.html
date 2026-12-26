@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Campus Event Hub – discover and register for campus events.">
+<title>Events – Campus Event Hub</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="logo" href="index.html">Campus<span>Event</span>Hub</a>
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav id="mainNav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="events.html" class="current">Events</a>
+      <a href="registration.html">Register</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="container"><h1>All Events</h1>
+  <div class="toolbar">
+    <label class="sr-only" for="searchBox">Search events</label>
+    <input type="search" id="searchBox" placeholder="Search by title, venue, club…" autocomplete="off">
+    <label class="sr-only" for="sortSelect">Sort events</label>
+    <select id="sortSelect"><option value="date">Sort: Date</option><option value="title">Sort: Title (A–Z)</option></select>
+  </div>
+  <div id="categoryBar" class="chips" role="group" aria-label="Filter by category"></div>
+  <p id="resultCount" class="meta" aria-live="polite"></p>
+  <div id="eventGrid" class="event-grid"></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container"><p>© 2026 Campus Event Hub · Web Development Mini-Project, Bennett University</p>
+  <p>Built by Sarthak Sharma, Rohit Singh, Divyansh Krishn &amp; Pushpvardhan Raunak</p></div>
+</footer>
+<script src="js/events.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
